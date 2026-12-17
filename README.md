@@ -1,0 +1,1 @@
+# Gyeongju-safe-path
